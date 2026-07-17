@@ -13,6 +13,7 @@
 | [docs/GOALS.md](./docs/GOALS.md) | 目標設計・フェーズ別マイルストーン・撤退基準 |
 | [docs/STRATEGY.md](./docs/STRATEGY.md) | 戦略の確定事項と意思決定ログ |
 | [docs/OWNER_TASKS.md](./docs/OWNER_TASKS.md) | 創業者がやること(毎朝の通知の元ネタ) |
+| [docs/VIDEO_AD_CAREER_ROADMAP.md](./docs/VIDEO_AD_CAREER_ROADMAP.md) | 地元企業向け映像広告クリエイター(一気通貫)のキャリアロードマップ |
 
 ## 開発
 
