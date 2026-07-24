@@ -32,6 +32,12 @@ export default function RootLayout({
                 映像クリエイター
               </Link>
               <Link
+                href="/tools/seedance"
+                className="hover:text-zinc-900 dark:hover:text-zinc-100"
+              >
+                Seedance料金計算
+              </Link>
+              <Link
                 href="/claim/demo"
                 className="hover:text-zinc-900 dark:hover:text-zinc-100"
               >
